@@ -48,3 +48,7 @@ You can play it directly in your Facebook Messenger app using this link:
 http://m.me/377390292667907?game=216916535757588
 
 
+
+## Open Web Arcade build
+
+This fork is hosted at https://openwebarcade.com/games/a-day-in-the-life. Original game and code by Mattia Fortunati, MIT licensed (see the licence file). The `owa/` folder is the static build used there, with relative paths and no outside requests; `build-owa.sh` recreates it.
